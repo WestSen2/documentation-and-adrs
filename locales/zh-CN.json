@@ -1,0 +1,16 @@
+{
+  "displayName": "文档与架构决策记录",
+  "shortDescription": "基于证据维护架构决策记录与技术文档",
+  "longDescription": "使用结构化流程编写架构决策记录、API 参考和更新日志，并检查文档漂移。以源代码和 Git 历史为依据，明确区分已验证事实与假设。",
+  "developerName": "Addy Osmani；Kimi 移植：WestSen2",
+  "tryPrompts": [
+    "根据仓库中的证据，为这项架构决策创建一份架构决策记录。",
+    "审查文档是否已偏离当前代码，并总结存在的缺口。"
+  ],
+  "skillOverrides": {
+    "documentation-and-adrs": {
+      "displayName": "文档与架构决策记录",
+      "description": "基于证据维护架构决策记录与技术文档"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "documentation-and-adrs",
+  "version": "0.1.0",
+  "description": "Create and maintain architecture decision records, API documentation, changelogs, and documentation-drift reviews grounded in repository evidence.",
+  "keywords": [
+    "ADR",
+    "architecture decisions",
+    "API documentation",
+    "changelog",
+    "documentation drift"
+  ],
+  "author": "Addy Osmani; Kimi port by WestSen2",
+  "license": "MIT",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "Documentation and ADRs",
+    "shortDescription": "Maintain ADRs and technical documentation with evidence checks",
+    "longDescription": "Use structured workflows for architecture decision records, API references, changelogs, and documentation-drift detection. Ground documentation in source code and Git history, and distinguish verified facts from assumptions.",
+    "developerName": "Addy Osmani; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/addyosmani/agent-skills/tree/main/skills/documentation-and-adrs",
+    "iconUrl": "",
+    "category": "DEVELOPER",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Create an ADR for this architecture decision using evidence from the repository.",
+      "Audit the documentation for drift from the current code and summarize the gaps."
+    ],
+    "skillOverrides": {
+      "documentation-and-adrs": {
+        "displayName": "Documentation and ADRs",
+        "description": "Maintain ADRs and technical documentation with evidence checks"
+      }
+    }
+  },
+  "skills": "./skills/"
+}
